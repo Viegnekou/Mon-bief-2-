@@ -1,0 +1,125 @@
+/* =========================================
+   1. LES BASES
+   ========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d8c39e; /* Le fond beige */
+    color: #222;
+    line-height: 1.5;
+}
+
+/* =========================================
+   2. LE BOUTON RETOUR
+   ========================================= */
+.btn-retour {
+    display: block;
+    text-align: right;
+    padding: 20px 40px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #1b5e20;
+    text-decoration: underline;
+    transition: color 0.2s;
+}
+
+.btn-retour:hover {
+    color: #000;
+}
+
+/* =========================================
+   3. LE CONTENEUR PRINCIPAL
+   ========================================= */
+.page-parcours {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 0 40px 80px 40px;
+}
+
+/* =========================================
+   4. LA STRUCTURE DES ÉTAPES
+   ========================================= */
+.etape {
+    margin-bottom: 50px;
+    scroll-margin-top: 20px;
+}
+
+.etape h2 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #111;
+}
+
+.contenu-etape {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 colonnes égales */
+    gap: 30px;
+    align-items: start;
+}
+
+/* =========================================
+   5. LA VIDÉO
+   ========================================= */
+.media {
+    width: 100%;
+}
+
+.media video {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 4px;
+    background-color: #000;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.15);
+    display: block;
+    transition: box-shadow 0.3s ease;
+}
+
+.media video:hover {
+    box-shadow: 4px 4px 20px rgba(0,0,0,0.3);
+}
+
+/* =========================================
+   6. LE TEXTE
+   ========================================= */
+.texte {
+    font-size: 13px;
+    color: #222;
+}
+
+.texte p {
+    margin-bottom: 12px;
+}
+
+.texte ul {
+    margin-left: 20px;
+    margin-bottom: 12px;
+}
+
+.texte li {
+    margin-bottom: 4px;
+}
+
+/* =========================================
+   7. RESPONSIVE (TÉLÉPHONE)
+   ========================================= */
+@media (max-width: 800px) {
+    .contenu-etape {
+        grid-template-columns: 1fr; /* Tout s'empile */
+        gap: 15px;
+    }
+    
+    .page-parcours {
+        padding: 0 20px 50px 20px;
+    }
+
+    .media video {
+        height: 200px;
+    }
+}
