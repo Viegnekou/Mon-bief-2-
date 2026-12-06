@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mon site web - Accueil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- LE MENU -->
+  <header class="nav">
+    <a href="index.html"><img src="images/logo.png" class="logo" alt="Logo"></a>
+    <nav>
+      <a href="index.html" class="lien-actif">Accueil</a>
+      <a href="parcours.html">Mon parcours</a>
+      <a href="technologie.html">Technologie</a>
+    </nav>
+    <form id="boutonRecherche">
+      <input id="recherche" list="VariétéPoivron" placeholder="Rechercher une variété">
+    </form>
+  </header>
+
+  <!-- LA BANNIÈRE -->
+  <section class="page_de_garde">
+    <h1>Cultiver l’avenir,<br><span>une graine</span> à la fois</h1>
+    <p>Découvrez, apprenez et appliquez les bonnes pratiques agricoles grâce à notre plateforme innovante.</p>
+    <a class="btn" href="parcours.html">Suivre ma culture →</a>
+  </section>
+
+  <!-- LE CONTENU PRINCIPAL -->
+  <h2 class="haut_de_menu">Réussir ma culture de poivron</h2>
+  
+  <div class="ma_palette_tout_savoir">
+    <!-- MENU DE GAUCHE -->
+    <aside class="menu_tout_savoir">
+      <h3>Tout savoir</h3>
+      <a href="#varietes">Les variétés de poivron</a>
+      <a href="parcours.html">Culture du poivron: du semis à la récolte</a>
+      <a class="sub" href="parcours.html#semer">Semer</a>
+      <a class="sub" href="parcours.html#acclimater">Acclimater</a>
+      <a class="sub" href="parcours.html#planter">Planter</a>
+      <a class="sub" href="parcours.html#entretenir">Entretenir</a>
+      <a class="sub" href="parcours.html#recolter">Récolter</a>
+    </aside>
+
+    <!-- CONTENU DE DROITE -->
+    <main>
+      <div class="identite_de_mon_poivron">
+        <div>
+          <h4>Tout savoir</h4>
+          <small>Famille : Solanacées</small>
+          <small>Genre : Capsicum</small>
+          <small>Espèce : Capsicum sp.</small>
+        </div>
+        <img src="images/Poivron Acceuil.jpg" alt="Poivrons">
+      </div>
+
+      <h3 class="type_varites" id="varietes">Les variétés de poivron</h3>
+      
+      <div class="varietes_numerote">
+        <a href="#var-a"><img src="images/poivronRouge.jpg" alt="A"><b>A</b></a>
+        <a href="#var-b"><img src="images/Poivron Jaune.jpg" alt="B"><b>B</b></a>
+        <a href="#var-c"><img src="images/Poivron long.jpg" alt="C"><b>C</b></a>
+        <a href="#var-d"><img src="images/Poivron long Jaune.jpg" alt="D"><b>D</b></a>
+      </div>
+
+      <div class="details_varite">
+        <!-- Variété A -->
+        <div class="v-row">
+          <img src="images/Red Poivron.jpg" alt="Poivron rouge">
+          <div class="v-item" id="var-a">
+            <h4>A. Poivron rouge en forme de cœur</h4>
+            <p>Une variété précoce et une saveur délicatement sucrée.</p>
+            <b>Caractéristiques :</b>
+            <ul>
+              <li>Couleur : rouge vif à rouge foncé.</li>
+              <li>Forme : arrondie, en forme de cœur.</li>
+              <li>Chair : épaisse, tendre et juteuse.</li>
+              <li>Saveur : douce et sucrée.</li>
+              <li>Utilisation : salades, grillades et légumes farcis.</li>
+            </ul>
+            <p><b>Le saviez-vous ?</b> À modifier avec votre texte.</p>
+          </div>
+        </div>
+
+        <!-- Variété B -->
+        <div class="v-row">
+          <img src="images/Yello Poivron.jpg" alt="Poivron jaune">
+          <div class="v-item" id="var-b">
+            <h4>B. Poivron jaune charnu et côtelé</h4>
+            <p>Une belle couleur dorée et une texture croquante.</p>
+            <b>Caractéristiques :</b>
+            <ul>
+              <li>Couleur : jaune vif à jaune doré.</li>
+              <li>Forme : cubique et côtelée.</li>
+              <li>Chair : épaisse et charnue.</li>
+              <li>Saveur : douce et fruitée.</li>
+            </ul>
+            <p><b>Le saviez-vous ?</b> À modifier avec votre texte.</p>
+          </div>
+        </div>
+
+        <!-- Variété C -->
+        <div class="v-row">
+          <img src="images/Orange Poivron.jpg" alt="Poivron orange">
+          <div class="v-item" id="var-c">
+            <h4>C. Poivron orange long et conique</h4>
+            <p>Une allonge élégante à saveur sucrée.</p>
+            <b>Caractéristiques :</b>
+            <ul>
+              <li>Couleur : orange vif.</li>
+              <li>Forme : longue et conique.</li>
+              <li>Chair : charnue.</li>
+              <li>Saveur : douce et fruitée.</li>
+            </ul>
+            <p><b>Le saviez-vous ?</b> À modifier avec votre texte.</p>
+          </div>
+        </div>
+
+        <!-- Variété D -->
+        <div class="v-row">
+          <img src="images/Yello Alonge Poivron.jpg" alt="Poivron jaune allongé">
+          <div class="v-item" id="var-d">
+            <h4>D. Poivron jaune allongé et charnu</h4>
+            <p>Un fruit généreux, allongé, à chair épaisse.</p>
+            <b>Caractéristiques :</b>
+            <ul>
+              <li>Couleur : jaune clair à jaune doré.</li>
+              <li>Forme : allongée, légèrement pointue.</li>
+              <li>Saveur : douce et légèrement sucrée.</li>
+            </ul>
+            <p><b>Le saviez-vous ?</b> À modifier avec votre texte.</p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
