@@ -16,6 +16,12 @@
     </nav>
     <form id="boutonRecherche">
       <input id="recherche" list="VariétéPoivron" placeholder="Rechercher une variété">
+        <datalist id="VariétéPoivron">
+            <option value="Poivron rouge en forme de cœur">
+            <option value="Poivron jaune charnu et côtelé">
+            <option value="Poivron orange long et conique">
+            <option value="Poivron jaune allongé et charnu">
+        </datalist>
     </form>
   </header>
   <section class="page_de_garde">
@@ -56,7 +62,7 @@
         <!-- Variété A -->
         <div class="v-row">
           <img src="images/Red Poivron.jpg" alt="Poivron rouge">
-          <div class="v-item" id="var-a">
+          <div class="v-item" id="red_poivron">
             <h4>A. Poivron rouge en forme de cœur</h4>
             <p>Une variété précoce et une saveur délicatement sucrée.</p>
             <b>Caractéristiques :</b>
@@ -74,7 +80,7 @@
         <!-- Partie de ma variété B -->
         <div class="v-row">
           <img src="images/Yello Poivron.jpg" alt="Poivron jaune">
-          <div class="v-item" id="var-b">
+          <div class="v-item" id="yello_poivon">
             <h4>B. Poivron jaune charnu et côtelé</h4>
             <p>Une belle couleur dorée et une texture croquante.</p>
             <b>Caractéristiques :</b>
@@ -92,7 +98,7 @@
         <!-- Partie de ma variété C -->
         <div class="v-row">
           <img src="images/Orange Poivron.jpg" alt="Poivron orange">
-          <div class="v-item" id="var-c">
+          <div class="v-item" id="orange_poivron">
             <h4>C. Poivron orange long et conique</h4>
             <p>Une allonge élégante à saveur sucrée.</p>
             <b>Caractéristiques :</b>
@@ -109,7 +115,7 @@
         <!-- Partie de ma variété D -->
         <div class="v-row">
           <img src="images/Yello Alonge Poivron.jpg" alt="Poivron jaune allongé">
-          <div class="v-item" id="var-d">
+          <div class="v-item" id="yello_alonge_poivron">
             <h4>D. Poivron jaune allongé et charnu</h4>
             <p>Un fruit généreux, allongé, à chair épaisse.</p>
             <b>Caractéristiques :</b>
@@ -125,5 +131,6 @@
       </div>
     </main>
   </div>
+  <script src="script.js"></script>
 </body>
 </html>
