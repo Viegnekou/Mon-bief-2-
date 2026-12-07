@@ -1,6 +1,6 @@
-var recherche_de_variete = document.getElementById("recherche");
+const recherche_de_variete = document.getElementById("recherche");
 recherche_de_variete.onchange = function(){
-    var varite_choici = recherche_de_variete.value;
+    const varite_choici = recherche_de_variete.value;
     if(varite_choici == "Poivron rouge en forme de cœur"){
         document.getElementById("red_poivron").scrollIntoView({ behavior: "smooth" });
     }

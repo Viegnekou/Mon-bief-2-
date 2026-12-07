@@ -244,14 +244,14 @@ a {
     gap: 30px;
 }
 
-.v-row {
+.varites {
     display: grid;
     grid-template-columns: 180px 1fr; /* Image 180px à gauche */
     gap: 20px;
     align-items: start;
 }
 
-.v-row img {
+.varites img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -259,17 +259,17 @@ a {
     min-height: 180px;
 }
 
-.v-item {
+.mes_varites {
     font-size: 14px;
     line-height: 1.6;
 }
 
-.v-item h4 {
+.mes_varites h4 {
     font-size: 18px;
     margin-bottom: 5px;
 }
 
-.v-item ul {
+.mes_varites ul {
     margin-left: 20px;
     margin-top: 5px;
     margin-bottom: 10px;
@@ -278,15 +278,12 @@ a {
     .ma_palette_tout_savoir {
         grid-template-columns: 1fr; 
     }
-
     .varietes_numerote {
         grid-template-columns: 1fr 1fr; 
     }
-
-    .v-row {
+    .varites {
         grid-template-columns: 1fr; 
     }
-
     .page_de_garde {
         padding: 0 20px;
     }
