@@ -62,7 +62,6 @@ a {
     background-color: #e0c690;
     position: sticky;
     top: 0;
-    z-index: 10;
 }
 
 .logo {
@@ -135,11 +134,11 @@ a {
 
 .ma_palette_tout_savoir {
     display: grid;
-    grid-template-columns: 280px 1fr; /* 280px pour le menu, le reste pour le contenu */
+    grid-template-columns: 280px 1fr; 
     gap: 30px;
     padding: 0 40px;
     max-width: 1200px;
-    margin: 0 auto; /* Centre le tout sur la page */
+    margin: 0 auto; 
 }
 
 .menu_tout_savoir {
@@ -277,15 +276,15 @@ a {
 }
 @media (max-width: 800px) {
     .ma_palette_tout_savoir {
-        grid-template-columns: 1fr; /* Le menu passe au-dessus du texte */
+        grid-template-columns: 1fr; 
     }
 
     .varietes_numerote {
-        grid-template-columns: 1fr 1fr; /* 2 colonnes au lieu de 4 */
+        grid-template-columns: 1fr 1fr; 
     }
 
     .v-row {
-        grid-template-columns: 1fr; /* L'image passe au-dessus du texte */
+        grid-template-columns: 1fr; 
     }
 
     .page_de_garde {
