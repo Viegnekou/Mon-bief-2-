@@ -23,7 +23,7 @@ body {
     background-color: aliceblue;
 }
 .page-parcours {
-    max-width: 950px;
+    width: 950px;
     margin: 0 auto;
     padding: 0 40px 80px 40px;
 }
@@ -69,16 +69,14 @@ body {
 .texte li {
     margin-bottom: 4px;
 }
-@media (max-width: 800px) {
+@media (width: 800px) {
     .contenu-etape {
         grid-template-columns: 1fr; 
         gap: 15px;
     }
-    
     .page-parcours {
         padding: 0 20px 50px 20px;
     }
-
     .media video {
         height: 200px;
     }
