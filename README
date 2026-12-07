@@ -1,0 +1,76 @@
+# Plant Digital Nursery
+Site web statique interactif dédié à la conduite d'une pépinière de poivrons (du semis à la récolte) et à la découverte des technologies agricoles modernes, réalisé dans le cadre du Brief Projet 2 - Digital Farming School.
+
+## Technologies utilisées
+- HTML5 (balises sémantiques)
+- CSS3 (Flexbox, Grid, Responsive Design, Animations)
+- JavaScript Vanilla (Manipulation du DOM)
+
+## Structure du projet
+Mon-bief-2-/
+│
+├── index.html
+├── parcours.html
+├── technolie.html
+│
+├── css/
+│ ├── style.css
+|  ├── technologie.css
+│ └── parcours.css
+│
+├── js/
+│ └── script.js
+│
+├── images/
+│ ├── NavBarImage.png
+│ ├── Acceuil Image.png
+│ ├── page de garde.png
+│ ├── Poivron long.jpg
+│ ├── Poivron long Jaune.jpg
+│ ├── poivronRouge.jpg
+│ ├── Red Poivron.jpg
+│ ├── Orange Poivron.jpg
+│ ├── Yello Poivron.jpg
+│ ├── Yello Allonge Poivron.jpg
+│ ├── Poivron Jaune.png
+│ ├── logo.png
+│ │
+│ └── videos/
+│ ├── semer.mp4
+│ ├── acclimater.mp4
+│ ├── planter.mp4
+│ ├── entretenir.mp4
+│ └── recolter.mp4
+
+└── README.md
+
+index.html : Page d'accueil avec le hero section, les variétés de poivrons et la navigation.
+
+parcours.html : Page détaillant les 5 étapes de la pépinière avec vidéos et conseils.
+
+css/style.css : Feuille de style globale.
+
+css/parcours.css : Feuille de style spécifique à la page parcours.
+
+js/script.js : Scripts pour l'interactivité et la manipulation du DOM ou l'utilisateur peux chercher les varités de poivron dans la barre recherche.
+
+images/ : Photos des variétés et capsules vidéos.
+
+Maquette UI/UX
+Le design du site a été entièrement prototypé sur Figma.
+
+Lien Figma : Accéder à la maquette: https://www.figma.com/design/neb9n0ecfeXY6QUUkK5ilO/Sans-titre?node-id=0-1&t=4XJYQF3OzG8ZRC1z-1
+
+Aperçu : images/page de garde.png
+
+Données et Technologies Agritech
+Le site intègre une présentation des outils modernes de gestion de parcelle.
+
+Technologies : Drones de cartographie (DJI Mavic 3 Multispectral), Capteurs NDVI, Sondes de sol IoT, Stations météo.
+
+Diagnostic : Module d'analyse de la santé des cultures via images satellites (NDVI).
+
+Auteur
+VIEKNEKOU Koffi Bogar 
+
+GitHub : https://github.com/Viegnekou
