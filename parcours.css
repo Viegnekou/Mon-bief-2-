@@ -10,17 +10,15 @@ body {
     line-height: 1.5;
 }
 .btn-retour {
-    display: block;
-    text-align: right;
-    padding: 20px 40px;
-    font-size: 13px;
+    position: absolute; 
+    top: 20px;         
+    right: 40px;      
     font-weight: bold;
     color: #1b5e20;
     text-decoration: underline;
 }
 .btn-retour:hover {
     color: #000;
-    background-color: aliceblue;
 }
 .page-parcours {
     width: 950px;
@@ -28,8 +26,8 @@ body {
     padding: 0 40px 80px 40px;
 }
 .etape {
-    margin-bottom: 50px;
-    scroll-margin-top: 20px;
+    margin-bottom: 30px;
+    margin-top: 50px;
 }
 .etape h2 {
     font-size: 20px;

@@ -236,7 +236,7 @@ a {
     height: 25px;
     border-radius: 50%;
     text-align: center;
-    line-height: 25px; /* Centre la lettre verticalement */
+    line-height: 25px; 
 }
 .details_varite {
     display: flex;
@@ -246,7 +246,7 @@ a {
 
 .varites {
     display: grid;
-    grid-template-columns: 180px 1fr; /* Image 180px à gauche */
+    grid-template-columns: 180px 1fr; 
     gap: 20px;
     align-items: start;
 }
